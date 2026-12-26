@@ -1,0 +1,47 @@
+name: calculator_app
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.7
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # App Packages
+  google_fonts: ^6.2.1
+  flutter_riverpod: ^2.5.1
+  shared_preferences: ^2.2.3
+  lottie: ^3.1.2
+  flutter_animate: ^4.5.0
+  iconsax: ^0.0.8
+  haptic_feedback: ^0.5.1
+  http: ^1.2.2
+  audioplayers: ^6.1.0
+  url_launcher: ^6.3.0
+  google_mobile_ads: ^5.0.0
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/sounds/click.wav
+    - assets/icon/icon.png
+
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon/icon.png"
